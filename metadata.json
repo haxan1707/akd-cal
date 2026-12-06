@@ -1,0 +1,6 @@
+{
+  "name": "ALD Property",
+  "description": "Property tax, stamp duty, and legal drafting charges calculator for Abbasi Legal Drafting (Filer & Non-Filer).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

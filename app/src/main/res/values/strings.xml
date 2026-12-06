@@ -1,0 +1,100 @@
+<resources>
+    <string name="app_name">ALD Property</string>
+
+    <!-- Header & Brand -->
+    <string name="brand_title_line1">ABBASI LEGAL DRAFTING</string>
+    <string name="brand_title_line2">PRINTING PRESS &amp; STAMP</string>
+    <string name="brand_subtitle_urdu">رجسٹری اور وراثتی کاغذات کے لیے رابطہ کریں</string>
+    <string name="contact_person_name">Khalid Hussain Abbasi</string>
+    <string name="contact_phone_primary">0315-5161503</string>
+    <string name="contact_phone_secondary">0311-1199901</string>
+    <string name="logo_content_description">Abbasi Legal Drafting emblem</string>
+    <string name="dial_phone_content_description">Call %1$s</string>
+
+    <!-- Navigation Destinations -->
+    <string name="nav_all">Calculator</string>
+    <string name="nav_seller">Seller Tax</string>
+    <string name="nav_purchaser">Purchaser</string>
+    <string name="nav_summary">Summary</string>
+
+    <!-- Property Information Section -->
+    <string name="section_property_info">Property Information</string>
+    <string name="label_client_name">Client Name</string>
+    <string name="hint_client_name">Enter client name</string>
+    <string name="label_mauza">Mauza / Village</string>
+    <string name="hint_mauza">Enter Mauza name</string>
+    <string name="label_dc_rate">DC Rate</string>
+    <string name="label_marla">Marla</string>
+    <string name="hint_zero">0</string>
+    <string name="label_total_value">Total Value</string>
+    <string name="label_total_property_value">Total Property Value</string>
+    <string name="currency_pkr_prefix">PKR %1$s</string>
+
+    <!-- Column Headers -->
+    <string name="col_item">Item</string>
+    <string name="col_filer">FILER</string>
+    <string name="col_non_filer">NON-FILER</string>
+    <string name="cd_toggle_seller_filer">Toggle Seller Filer tax calculation</string>
+    <string name="cd_toggle_seller_non_filer">Toggle Seller Non-Filer tax calculation</string>
+    <string name="cd_toggle_purchaser_filer">Toggle Purchaser Filer charges calculation</string>
+    <string name="cd_toggle_purchaser_non_filer">Toggle Purchaser Non-Filer charges calculation</string>
+
+    <!-- Seller Tax Section -->
+    <string name="section_seller_tax">Seller Tax</string>
+    <string name="label_gain_tax">Gain Tax</string>
+    <string name="rate_seller_gain_filer">2.75%</string>
+    <string name="rate_seller_gain_non_filer">11.5%</string>
+    <string name="label_fard_charges">Fard Charges</string>
+    <string name="label_application_charges">Application Charges</string>
+    <string name="label_verification_charges">Verification Charges</string>
+    <string name="label_total">Total</string>
+    <string name="label_seller_total">Seller Total</string>
+
+    <!-- Purchaser Charges Section -->
+    <string name="section_purchaser_charges">Purchaser Charges</string>
+    <string name="label_stamp_duty">Stamp Duty (1%)</string>
+    <string name="label_registration_plra_fee">Registration/PLRA Fee</string>
+    <string name="label_advance_tax">Advance Tax</string>
+    <string name="rate_purchaser_adv_filer">1.25%</string>
+    <string name="rate_purchaser_adv_non_filer">10.5%</string>
+    <string name="label_inteqal_fee">Inteqal Fee</string>
+    <string name="label_services_charges">Services Charges</string>
+    <string name="label_purchaser_total">Purchaser Total</string>
+
+    <!-- Summary & Quick Bar -->
+    <string name="summary_grand_seller_purchaser">Combined Totals (Seller + Purchaser)</string>
+    <string name="summary_combined_total">Combined Total</string>
+    <string name="summary_combined_filer">Combined (Both Filer)</string>
+    <string name="summary_combined_non_filer">Combined (Both Non-Filer)</string>
+    <string name="summary_property_banner">Property Value: %1$s</string>
+    <string name="summary_empty_tip">Enter DC Rate and Marla to calculate property taxes and registration charges.</string>
+    <string name="summary_rate_reference">Tax Rates Applied</string>
+    <string name="summary_rate_details">Seller Gain Tax: 2.75% Filer / 11.5% Non-Filer • Stamp Duty: 1% • PLRA Fee: PKR 1,000 • Purchaser Advance Tax: 1.25% Filer / 10.5% Non-Filer</string>
+
+    <!-- Footer -->
+    <string name="footer_firm_name">Abbasi Legal Drafting</string>
+    <string name="footer_address">Gondal Plaza, Near SLS School, Sector G-11/4, Islamabad</string>
+    <string name="footer_export_subline">ALD Property Calculator · G-11/4, Islamabad · Near Market Khan Pura Ward 5</string>
+
+    <!-- Actions & Dialogs -->
+    <string name="action_export_share">Export / Share Calculation</string>
+    <string name="action_share_short">Share</string>
+    <string name="action_copy_summary">Copy Text</string>
+    <string name="action_print_receipt">Print / Save PDF</string>
+    <string name="action_reset_all">Reset All Fields</string>
+    <string name="share_chooser_title">Share ALD Property Calculation</string>
+    <string name="share_subject">ALD Property Calculation - %1$s</string>
+    <string name="share_subject_default">ALD Property Calculation</string>
+
+    <string name="reset_dialog_title">Reset all fields?</string>
+    <string name="reset_dialog_message">This will clear all entered client details, rates, and charges, and re-enable all Filer and Non-Filer options.</string>
+    <string name="reset_dialog_confirm">Reset</string>
+    <string name="reset_dialog_cancel">Cancel</string>
+
+    <!-- Feedback -->
+    <string name="toast_fields_reset">All fields reset.</string>
+    <string name="toast_copied_clipboard">Calculation copied to clipboard.</string>
+    <string name="toast_no_share_app">No app available to share calculation.</string>
+    <string name="toast_print_error">Printing is not available on this device.</string>
+    <string name="placeholder_dash">—</string>
+</resources>
